@@ -1,9 +1,9 @@
 # Class Work - Node Backend + GitHub Push (Fullstack Skeleton)
 
 ## Student Details
-Name: YOUR_NAME  
-Enrollment: YOUR_ENROLLMENT  
-Section: YOUR_SECTION
+Name: Vishal Singh Kushwaha  
+Enrollment: CS-23411025  
+Section: 3CSE5
 
 ## Run Backend
 cd backend
